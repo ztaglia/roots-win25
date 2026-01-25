@@ -67,10 +67,10 @@ if __name__ == "__main__":
     data = fetch_hourly_weather(
         latitude=lat,
         longitude=lon,
-        start_date="2025-08-01",
-        end_date="2025-12-18"
+        start_date="2024-01-11",
+        end_date="2026-01-10"
     )
 
-    save_hourly_to_csv(data, "hourly_weather_valpo_fall_win_25.csv")
+    save_hourly_to_csv(data, "updated-hourly_weather_valpo_2024-26.csv")
 
     print("Hourly CSV with separate date and hour saved successfully.")

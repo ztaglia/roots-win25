@@ -37,3 +37,7 @@ instance/
 node_modules/
 dist/
 build/
+
+# csv files
+.csv
+*.csv
